@@ -49,7 +49,8 @@ jobs:
           SMTP_FROM_PASSWORD:   ${{ secrets.SMTP_FROM_PASSWORD }}
           ALERT_RECIPIENTS:     ${{ secrets.ALERT_RECIPIENTS }}
           SLACK_BOT_TOKEN:      ${{ secrets.SLACK_BOT_TOKEN }}
-          SLACK_CHANNEL_ID:     ${{ secrets.SLACK_CHANNEL_ID }}
+          # Keep FBA return alerts in #customer-feedback-and-insights.
+          SLACK_CHANNEL_ID:     "C0B9GTV9065"
         run: python returns_monitor.py ${{ inputs.dry_run && '--dry-run' || '' }}
 
       - name: Commit state
