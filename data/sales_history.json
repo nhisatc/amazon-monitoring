@@ -18376,5 +18376,53 @@
     "asin": "B097HP7DQ6",
     "units": 73,
     "revenue": 2512.28
+  },
+  {
+    "date": "2026-12-13",
+    "asin": "B08Y83DNZ5",
+    "units": 126,
+    "revenue": 2498.55
+  },
+  {
+    "date": "2026-12-13",
+    "asin": "B097LTHS4S",
+    "units": 185,
+    "revenue": 2935.16
+  },
+  {
+    "date": "2026-12-13",
+    "asin": "B0BJH3RD1F",
+    "units": 31,
+    "revenue": 433.69
+  },
+  {
+    "date": "2026-12-13",
+    "asin": "B0BR99MF15",
+    "units": 96,
+    "revenue": 3324.05
+  },
+  {
+    "date": "2026-12-13",
+    "asin": "B0DDWQ1515",
+    "units": 88,
+    "revenue": 879.12
+  },
+  {
+    "date": "2026-12-13",
+    "asin": "B0DSCKXPQH",
+    "units": 8,
+    "revenue": 143.92
+  },
+  {
+    "date": "2026-12-13",
+    "asin": "B09CV925V4",
+    "units": 1,
+    "revenue": 5.99
+  },
+  {
+    "date": "2026-12-13",
+    "asin": "B097HP7DQ6",
+    "units": 48,
+    "revenue": 1667.27
   }
 ]
