@@ -209,10 +209,29 @@ def should_suppress(asin: str, product_name: str, themes: set[str]) -> bool:
 
 # ── Classification ─────────────────────────────────────────────────────────────
 
+# A document request may legitimately contain words that also describe a
+# defect (e.g. "allergen statement" or "recommended shelf life"). Remove
+# only those neutral phrases, never the entire request: mixed complaint/document
+# messages must still match actual symptoms, defects and expired product.
+NEUTRAL_DOCUMENT_PHRASES = re.compile(
+    r"\b(?:allergen(?:s)? (?:statement|declaration|information|certificate)s?|"
+    r"allergy (?:statement|declaration|information)|"
+    r"(?:recommended|expected|typical) shelf life|"
+    r"shelf life and storage conditions|what is the shelf life)\b",
+    re.I,
+)
+
+
 def classify(text: str) -> set[str]:
     if not text:
         return set()
-    return {name for name, rx in PATTERNS.items() if rx.search(text)}
+    matches = {name for name, rx in PATTERNS.items() if rx.search(text)}
+    if "documentation" in matches:
+        complaint_text = NEUTRAL_DOCUMENT_PHRASES.sub(" ", text)
+        matches = {name for name, rx in PATTERNS.items()
+                   if rx.search(complaint_text)}
+        matches.add("documentation")
+    return matches
 
 
 # Amazon wraps some buyer messages in a Customer Service preamble. Classifying
