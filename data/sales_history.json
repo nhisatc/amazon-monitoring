@@ -19666,5 +19666,89 @@
     "asin": "B0H9JSHPW1",
     "units": 0,
     "revenue": 0.0
+  },
+  {
+    "date": "2026-12-31",
+    "asin": "B08Y83DNZ5",
+    "units": 35,
+    "revenue": 803.02
+  },
+  {
+    "date": "2026-12-31",
+    "asin": "B097LTHS4S",
+    "units": 77,
+    "revenue": 1231.23
+  },
+  {
+    "date": "2026-12-31",
+    "asin": "B0H9K3HBPT",
+    "units": 0,
+    "revenue": 0.0
+  },
+  {
+    "date": "2026-12-31",
+    "asin": "B0BJH3RD1F",
+    "units": 27,
+    "revenue": 404.73
+  },
+  {
+    "date": "2026-12-31",
+    "asin": "B0H9JSHPW1",
+    "units": 0,
+    "revenue": 0.0
+  },
+  {
+    "date": "2026-12-31",
+    "asin": "B0BR99MF15",
+    "units": 122,
+    "revenue": 4263.78
+  },
+  {
+    "date": "2026-12-31",
+    "asin": "B0DDWQ1515",
+    "units": 79,
+    "revenue": 769.23
+  },
+  {
+    "date": "2026-12-31",
+    "asin": "B0DSCKXPQH",
+    "units": 6,
+    "revenue": 107.94
+  },
+  {
+    "date": "2026-12-31",
+    "asin": "B09CV925V4",
+    "units": 30,
+    "revenue": 149.7
+  },
+  {
+    "date": "2026-12-31",
+    "asin": "B0H9JT2TMP",
+    "units": 0,
+    "revenue": 0.0
+  },
+  {
+    "date": "2026-12-31",
+    "asin": "B097HP7DQ6",
+    "units": 58,
+    "revenue": 2018.92
+  },
+  {
+    "date": "2026-12-31",
+    "asin": "B0H9JQ55ND",
+    "units": 0,
+    "revenue": 0.0
+  },
+  {
+    "date": "2026-12-31",
+    "asin": "B0HJ7B9Z82",
+    "units": 0,
+    "revenue": 0.0
+  },
+  {
+    "date": "2026-12-31",
+    "asin": "B08Y7X8375",
+    "units": 1,
+    "revenue": 14.99
   }
 ]
